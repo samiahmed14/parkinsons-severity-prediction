@@ -1,0 +1,8 @@
+model,subset,cv_rmse,cv_sd,train_rmse,validation_rmse,validation_mae,validation_r2
+Mean baseline,All,,,,13.033,10.175,-0.178
+OLS,Demographics + Nonlinear Voice,9.487,0.588,8.380,14.550,11.797,-0.468
+Ridge,Demographics + Nonlinear Voice,9.228,0.728,8.453,14.060,11.376,-0.370
+SVR,Demographics + Nonlinear Voice,9.571,1.045,9.003,13.672,10.762,-0.296
+Bagging,Voice Only,10.483,1.200,5.267,14.782,11.765,-0.515
+Random Forest,Demographics Only,9.956,1.344,7.710,12.882,10.523,-0.151
+XGBoost,Voice Only,10.034,1.225,9.017,13.921,11.103,-0.344

@@ -1,0 +1,11 @@
+{
+  "selected_by": "training CV RMSE",
+  "selected_model": "Random Forest",
+  "train_rows": 4610,
+  "validation_rows": 1265,
+  "train_patients": 33,
+  "validation_patients": 9,
+  "full_grid_search": false,
+  "xgboost_skipped": true,
+  "bootstrap": "2000 patient-level percentile resamples; conditional on fitted model and nine held-out patients"
+}
